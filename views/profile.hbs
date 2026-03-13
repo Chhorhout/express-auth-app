@@ -1,0 +1,36 @@
+<div class="profile-wrapper">
+  <div class="profile-header">
+    <div class="profile-avatar">
+      <span class="avatar-initials">{{avatarInitials}}</span>
+    </div>
+    <h1 class="profile-name">{{fullName}}</h1>
+    <p class="profile-subtitle">Account Overview</p>
+  </div>
+
+  <div class="profile-content">
+    <div class="info-card">
+      <div class="info-icon">✉</div>
+      <div class="info-body">
+        <span class="info-label">Email</span>
+        <span class="info-value">{{email}}</span>
+      </div>
+    </div>
+
+    <div class="info-card">
+      <div class="info-icon">📝</div>
+      <div class="info-body">
+        <span class="info-label">Bio</span>
+        <p class="info-value info-bio">{{bio}}</p>
+      </div>
+    </div>
+
+    <div class="profile-actions">
+      <a href="/toggle-theme" class="btn btn-secondary">
+        <span class="btn-icon">🌓</span> Toggle Theme
+      </a>
+      <a href="/logout" class="btn btn-primary">
+        <span class="btn-icon">→</span> Logout
+      </a>
+    </div>
+  </div>
+</div>

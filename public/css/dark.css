@@ -1,0 +1,32 @@
+/* Dark theme */
+.theme-dark {
+  background-color: #1a1a2e;
+  color: #e2e8f0;
+}
+
+.theme-dark .login-card,
+.theme-dark .profile-card {
+  background: #16213e;
+  border: 1px solid #0f3460;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
+}
+
+.theme-dark input {
+  border: 1px solid #0f3460;
+  background: #1a1a2e;
+  color: #e2e8f0;
+}
+
+.theme-dark .btn-primary {
+  background: #3b82f6;
+  color: #fff;
+}
+
+.theme-dark .btn-secondary {
+  background: #4b5563;
+  color: #fff;
+}
+
+.theme-dark .error {
+  color: #f87171;
+}
